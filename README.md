@@ -47,7 +47,7 @@ Mercora is a responsive e-commerce frontend application built with React, TypeSc
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/rasulshaikh-dev/mercora.git
 ```
 
 Navigate into the project:
