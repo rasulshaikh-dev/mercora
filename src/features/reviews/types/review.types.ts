@@ -1,0 +1,1 @@
+export interface Review { id: string; productId: number; name: string; rating: number; title: string; comment: string; date: string }
