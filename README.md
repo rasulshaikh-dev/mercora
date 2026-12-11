@@ -1,149 +1,101 @@
+# MERCORA — E-commerce & Shopping Platform
 
-# Mercora – E-commerce & Shopping Platform
+A responsive e-commerce frontend application built with React, TypeScript, and Redux Toolkit. It provides a modern shopping experience with product discovery, cart management, wishlists, checkout, and order tracking.
 
-Mercora is a responsive e-commerce frontend application built with React, TypeScript, and Redux Toolkit. It provides a modern shopping experience with product discovery, cart management, wishlists, checkout, and order tracking.
+## Project Overview
+
+MERCORA is a modern e-commerce web application designed to provide users with a smooth and convenient online shopping experience.
+
+The application brings together product browsing, search, filtering, shopping cart management, wishlists, and order-related interfaces in one responsive platform.
+
+The project demonstrates frontend development, state management, reusable components, and responsive user interface design.
+
+## Live Demo
+
+**Live Application:** [Visit MERCORA](https://mercora-plum.vercel.app/)
 
 ## Features
 
-- Responsive homepage and navigation
-- Product listing and product details
-- Product search, filtering, sorting, and pagination
-- Shopping cart with quantity management
-- Wishlist management
-- Checkout and order confirmation
-- User login and registration interfaces
-- Account and order history pages
-- Product reviews and ratings
-- Notifications and error handling
-- About Us and Contact pages
-- Responsive layouts for desktop, tablet, and mobile
-- SEO metadata and lazy-loaded routes
+- **Responsive Homepage:** Modern homepage and navigation experience.
+- **Product Listing:** Browse products and view product details.
+- **Product Search:** Search products and discover relevant items.
+- **Filtering and Sorting:** Organize products based on available options.
+- **Pagination:** Navigate through product listings.
+- **Shopping Cart:** Manage cart items and product quantities.
+- **Wishlist Management:** Save products for later.
+- **Checkout Interface:** Access checkout and order confirmation pages.
+- **User Authentication Interfaces:** Login and registration interfaces.
+- **Account Management:** Account and order history pages.
+- **Product Reviews:** Product ratings and review interfaces.
+- **Notifications:** User notifications and error handling.
 
-## Tech Stack
+## Technologies Used
 
-- React
+**Frontend**
+- React.js
 - TypeScript
-- Vite
-- Tailwind CSS
+- JavaScript
+- HTML5
+- CSS3
+
+**State Management**
 - Redux Toolkit
-- React Redux
-- React Router
-- Axios
-- React Hook Form
-- Zod
-- Lucide React
-- Vitest
-- React Testing Library
 
-## Getting Started
+**Development Tools**
+- Vite
+- Git
+- GitHub
+- VS Code
 
-### Prerequisites
+**Deployment**
+- Vercel
 
-- Node.js
-- npm
+## Application Sections
 
-### Installation
+The application includes the following major sections:
 
-Clone the repository:
+- Homepage
+- Product listing
+- Product details
+- Search and filtering
+- Shopping cart
+- Wishlist
+- Checkout
+- Login and registration
+- User account
+- Order history
 
-```bash
-git clone https://github.com/rasulshaikh-dev/mercora.git
-```
+## Project Preview
 
-Navigate into the project:
+Screenshots of the actual MERCORA application can be added here to showcase its homepage, product listings, shopping cart, and other key interfaces.
 
-```bash
-cd mercora
-```
+## Project Links
 
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-Open the local URL displayed in your terminal.
-
-## Available Scripts
-
-| Command | Description |
+| Resource | Link |
 |---|---|
-| `npm run dev` | Start development server |
-| `npm run build` | Build for production |
-| `npm run test -- --run` | Run all tests |
-| `npm run lint` | Run lint checks, if configured |
+| Live Application | [Visit MERCORA](https://mercora-plum.vercel.app/) |
+| GitHub Repository | [View Source Code](https://github.com/rasulshaikh-dev/mercora) |
+| Developer Portfolio | [View Portfolio](https://rasul-shaikh-portfolio.vercel.app/) |
 
-## Testing
+## Developer
 
-The project uses Vitest and React Testing Library.
+**Rasul Shaikh**  
+Frontend Developer
 
-Run the complete test suite:
+Interested in building modern, responsive, and user-friendly web applications using contemporary frontend technologies.
 
-```bash
-npm run test -- --run
-```
+**GitHub:** [rasulshaikh-dev](https://github.com/rasulshaikh-dev)
 
-Current test status: **133 tests passing across 23 test files.**
+**Portfolio:** [rasul-shaikh-portfolio.vercel.app](https://rasul-shaikh-portfolio.vercel.app/)
 
-## Production Build
+**Email:** [rasulshaikh.dev@gmail.com](mailto:rasulshaikh.dev@gmail.com)
 
-Create a production build:
+---
 
-```bash
-npm run build
-```
+<p align="center">
+  <strong>MERCORA — E-commerce & Shopping Platform</strong>
+</p>
 
-The generated production files are placed in the `dist` directory.
-
-## Project Structure
-
-```text
-src/
-├── app/
-├── assets/
-├── components/
-│   ├── common/
-│   ├── layout/
-│   └── ui/
-├── features/
-│   ├── auth/
-│   ├── cart/
-│   ├── notifications/
-│   ├── orders/
-│   ├── products/
-│   ├── reviews/
-│   └── wishlist/
-├── hooks/
-├── pages/
-├── routes/
-├── schemas/
-├── services/
-├── tests/
-├── types/
-└── utils/
-```
-
-## Important Notes
-
-- Product data is retrieved through the DummyJSON API.
-- Authentication, checkout, and contact form functionality are frontend demonstrations.
-- A production backend and real payment integration are not included.
-- Do not add private API keys or secrets to the repository.
-
-## Future Improvements
-
-- Backend integration
-- Secure authentication
-- Real payment gateway integration
-- Persistent order management
-- Deployment and continuous integration
-
-## Author
-
-Developed as a frontend portfolio project to demonstrate React and TypeScript skills.
+<p align="center">
+  Developed by Rasul Shaikh
+</p>
