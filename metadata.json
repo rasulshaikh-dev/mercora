@@ -1,0 +1,6 @@
+{
+  "name": "MERCORA",
+  "description": "Discover More. Shop Smarter. A complete, modern e-commerce and online shopping platform built with React and Bootstrap 5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
