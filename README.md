@@ -1,20 +1,40 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
 
-# Run and deploy your AI Studio app
+# MERCORA – E-commerce Website
 
-This contains everything you need to run your app locally.
+### Discover More. Shop Smarter.
 
-View your app in AI Studio: https://ai.studio/apps/e5bd1f17-7c94-4172-a468-82a1fdd786ae
+MERCORA is a responsive frontend e-commerce website built with React.js. It provides a user-friendly shopping experience with product browsing, search, filtering, cart management and wishlist functionality.
 
-## Run Locally
+## Technologies Used
 
-**Prerequisites:**  Node.js
+- HTML5
+- CSS3
+- Bootstrap 5
+- JavaScript ES6+
+- React.js
+- Vite
 
+## API Integration
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- DummyJSON API – Product data and product information.
+
+## Features
+
+- Responsive homepage
+- User login and registration interface
+- Product listing and product details
+- Product search
+- Product filtering and sorting
+- Shopping cart
+- Wishlist management
+- Checkout demonstration
+- Order history
+- User account section
+- Responsive navigation
+- Loading and error handling
+
+## Developer
+
+Rasul Shaikh
+
+GitHub: https://github.com/rasulshaikh-dev
